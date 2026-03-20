@@ -72,13 +72,14 @@ ytongu-mac: Apple M2 Max, 64GB RAM, macOS Sonoma 14.4.1, 1.8TB SSD
 ## Discord連携（channels: discord）
 
 ### マルチマシン構成
-Discordサーバー「tongu-lab」で3台のマシンをBot経由で操作する。
+Discordサーバー「tongu-claude-labs」で3台のマシンをBot経由で操作する。
+現在は1つのBot（claude-ytongu-mac）で全体をカバーし、チャンネルで使い分ける。
 
-| マシン | Bot名 | Discordチャンネル | 用途 |
-|--------|--------|-------------------|------|
-| ローカルMac (M2 Max) | `claude-ytongu-mac` | `#mac` | 手元の解析・図作成 |
-| NIG スパコン | `claude-ytongu-nig` | `#nig` | 大規模計算・ゲノム解析 |
-| ktomo-ws (Xeon6+RTX5090) | `claude-ktomo-ws` | `#ktomo` | GPU解析・共有WS |
+| マシン | Discordチャンネル | 用途 |
+|--------|-------------------|------|
+| ローカルMac (M2 Max) | `#local_mac` | 手元の解析・図作成 |
+| NIG スパコン | `#nig_server` | 大規模計算・ゲノム解析 |
+| ktomo-ws (Xeon6+RTX5090) | `#k-tomo_server` | GPU解析・共有WS |
 
 各マシンのCLAUDE.md: https://github.com/rce13/mac-claude-setup/tree/main/servers/
 

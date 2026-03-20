@@ -25,13 +25,13 @@ chmod +x setup.sh
 
 ## マルチマシン Discord 構成
 
-Discordサーバー「tongu-lab」で3台のマシンを個別Botで操作する。
+Discordサーバー「tongu-claude-labs」でチャンネルごとにマシンを使い分ける。
 
-| マシン | Bot名 | チャンネル | スペック |
-|--------|--------|-----------|---------|
-| ローカルMac | `claude-ytongu-mac` | `#mac` | M2 Max, 64GB RAM |
-| NIG スパコン | `claude-ytongu-nig` | `#nig` | EPYC 9654 x2 (192C), 1.5TB RAM |
-| ktomo-ws | `claude-ktomo-ws` | `#ktomo` | Xeon6 48C, 512GB RAM, RTX 5090 |
+| マシン | チャンネル | スペック |
+|--------|-----------|---------|
+| ローカルMac | `#local_mac` | M2 Max, 64GB RAM |
+| NIG スパコン | `#nig_server` | EPYC 9654 x2 (192C), 1.5TB RAM |
+| ktomo-ws | `#k-tomo_server` | Xeon6 48C, 512GB RAM, RTX 5090 |
 
 ## Discord Bot セットアップ（各マシン共通）
 

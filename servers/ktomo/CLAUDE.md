@@ -56,7 +56,7 @@ ktomo-ws: Xeon6 48C/96T, 512GB RAM, RTX 5090, Ubuntu 24.04, CUDA 13.0
 - バックグラウンド実行で長時間タスクをブロックしない
 
 ## Discord連携（channels: discord）
-- Bot名: `claude-ktomo-ws`
+- サーバー: `tongu-claude-labs` / チャンネル: `#k-tomo_server`
 - プラグイン: `discord@claude-plugins-official`（要bun）
 - 起動: `claude --channels plugin:discord@claude-plugins-official`
 - 設定: `/discord:configure <BOT_TOKEN>`

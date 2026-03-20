@@ -62,7 +62,7 @@ NIG スーパーコンピュータ 一般解析区画
 - バックグラウンド実行で長時間タスクをブロックしない
 
 ## Discord連携（channels: discord）
-- Bot名: `claude-ytongu-nig`
+- サーバー: `tongu-claude-labs` / チャンネル: `#nig_server`
 - プラグイン: `discord@claude-plugins-official`（要bun）
 - 起動: `claude --channels plugin:discord@claude-plugins-official`
 - 設定: `/discord:configure <BOT_TOKEN>`
