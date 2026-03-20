@@ -71,7 +71,18 @@ ytongu-mac: Apple M2 Max, 64GB RAM, macOS Sonoma 14.4.1, 1.8TB SSD
 
 ## Discord連携（channels: discord）
 
-### セットアップ
+### マルチマシン構成
+Discordサーバー「tongu-lab」で3台のマシンをBot経由で操作する。
+
+| マシン | Bot名 | Discordチャンネル | 用途 |
+|--------|--------|-------------------|------|
+| ローカルMac (M2 Max) | `claude-ytongu-mac` | `#mac` | 手元の解析・図作成 |
+| NIG スパコン | `claude-ytongu-nig` | `#nig` | 大規模計算・ゲノム解析 |
+| ktomo-ws (Xeon6+RTX5090) | `claude-ktomo-ws` | `#ktomo` | GPU解析・共有WS |
+
+各マシンのCLAUDE.md: https://github.com/rce13/mac-claude-setup/tree/main/servers/
+
+### セットアップ（各マシン共通）
 - プラグイン: `discord@claude-plugins-official`（要bun）
 - 起動: `claude --channels plugin:discord@claude-plugins-official`
 - 設定: `/discord:configure <BOT_TOKEN>`
@@ -83,6 +94,7 @@ ytongu-mac: Apple M2 Max, 64GB RAM, macOS Sonoma 14.4.1, 1.8TB SSD
 - 添付ファイルは自動ダウンロードされない → 必要時に `download_attachment` で取得
 - 大きなコード出力はファイルとして添付（`reply` の attachments 機能）
 - 解析結果の図はPDF/PNGを添付して共有する
+- マシン間でデータ転送が必要な場合はDiscord経由ではなくscp/rsyncを使う
 
 ### 利用可能ツール
 | ツール | 用途 |
