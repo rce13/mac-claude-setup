@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo \"=== $(hostname) ===\"; echo \"SSD: $(df -h / | tail -1 | awk '{print $4}') free\""
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "agent",
+            "prompt": "セッション終了処理: logs/lab_notebook_$(date +%Y%m%d_%H%M%S).md にラボノートを生成してください。内容: (1) 日付 (2) 解析の目的 (3) 実行した内容の要約 (4) 主要な結果・数値 (5) 生成したファイル一覧 (6) 未解決事項。",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  },
+  "env": {
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
+  }
+}
